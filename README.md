@@ -1,6 +1,6 @@
 # fast-food-analysis
 
-![Fast Food Dashboard](Dashboard 1.png)
+![Fast Food Dashboard](Dashboard%201.png)
 
 Used a public dataset from Kaggle to analyze data about fast food chains in the United States (2019)
 Goal: to find trends about top companies, top food categories, and which company had the most growth
