@@ -1,5 +1,5 @@
 # fast-food-analysis
-
+[View Interactive Dashboard on Tableau Public](https://public.tableau.com:9443/views/FastFoodIndustryAnalysis2019/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 ![Fast Food Dashboard](Dashboard%201.png)
 
 Used a public dataset from Kaggle to analyze data about fast food chains in the United States (2019)
@@ -20,3 +20,8 @@ Skills Learned:
 - Analyzing business data sets
 - Identifying trends and comparing company performance
 - Developing an interactive dashboard
+
+SQL Query
+[View SQL Queries](fast%20food%20sql.sql)
+
+
